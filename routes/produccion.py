@@ -1,3 +1,4 @@
+# Modulo Produccion y Reportes SQL - Juan Jose Pacheco Garcia
 """
 Gestión de Lotes de Producción y Consumo Automático de Ingredientes (Problemas 2, 3 y 4).
 Todo el descuento de materia prima y actualización de stock terminado corre en una transacción SQL.
