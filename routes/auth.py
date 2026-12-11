@@ -1,5 +1,5 @@
 """
-#DELEEE WILSON NINA
+#DELEE WILSON NINA CONDORI
 Rutas de autenticación y manejo de sesiones con JWT (JSON Web Token).
 Endpoints:
   - POST /api/auth/register -> Registrar un nuevo usuario
