@@ -1,4 +1,4 @@
-"""
+"""#JOSHUA MORALES
 Archivo de configuración del Sistema de Control de Producción para una Panadería.
 Funciona tanto en local (XAMPP) como en la nube (Vercel + Aiven / TiDB Cloud).
 """
